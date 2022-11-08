@@ -5,6 +5,11 @@ iOS 5조 "달 세뇨(Dal Segno)"의 그룹 프로젝트, Segno(세뇨)입니다.
 ## Segno(세뇨)란?
 (설명)
 
+## 팀원 소개
+|S035 유태호|S040 이예준|S041 이윤종|S054 최경민|
+|---|---|---|---|
+|(사진)|(사진)|(사진)|(사진)|
+
 ## 프로젝트 수행 기본 규칙
 - [그라운드 룰](https://windy-crayfish-861.notion.site/4764f6996db94ce2aac1fe350d3c486e)
 - [코드 컨벤션](https://windy-crayfish-861.notion.site/d9600e97c0224865a9b687c20d6e8d3d)
@@ -19,7 +24,7 @@ iOS 5조 "달 세뇨(Dal Segno)"의 그룹 프로젝트, Segno(세뇨)입니다.
 [Figma 링크](https://www.figma.com/file/vaVpioUuEqOvtBQ1OCDwvH/SegnoPrototype?node-id=0%3A1)
 
 ### Architecture (화질구지)
-![SegnoArchitecture](https://user-images.githubusercontent.com/80261919/200486438-967231b9-762c-4185-9206-e7e30ca287b8.jpg)
+수정중!
 
 ## 회의록
 |주차|월|화|수|목|금|회고|
