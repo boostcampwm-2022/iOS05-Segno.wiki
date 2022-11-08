@@ -36,7 +36,7 @@ D.S.로 표기되는 "달 세뇨" 음악 기호와 함께 쓰이는 기호입니
 ## 회의록
 |주차|월|화|수|목|금|회고|
 |-----|-----|-----|-----|-----|-----|-----|
-|Week 1|[📋](https://windy-crayfish-861.notion.site/11-7-2a5a4be41c584a71a0adf7321c2e982c)|-|-|-|-|--|
+|Week 1|[📋](https://windy-crayfish-861.notion.site/11-7-2a5a4be41c584a71a0adf7321c2e982c)|[📋](https://windy-crayfish-861.notion.site/11-8-44d5ad8f174f4153801a4bde1295adf5)|-|-|-|--|
 |Week 2|-|-|-|-|-|--|
 |Week 3|-|-|-|-|-|--|
 |Week 4|-|-|-|-|-|--|
