@@ -23,16 +23,6 @@ D.S.로 표기되는 "달 세뇨" 음악 기호와 함께 쓰이는 기호입니
 - [커밋 컨벤션](https://windy-crayfish-861.notion.site/90828b40bed3433daeeb8c472bbf25da)
 - [주간 일정표](https://windy-crayfish-861.notion.site/e95893df3eb34397bca03ee3163e8e6a)
 
-## 기획 및 프로토타입 내용
-### Flow Chart (화질구지)
-![SegnoFlowchart](https://user-images.githubusercontent.com/80261919/200483398-3bf0ae49-bbcd-43ab-8dc2-b31815deea45.jpeg)
-
-### Prototype
-[Figma 링크](https://www.figma.com/file/vaVpioUuEqOvtBQ1OCDwvH/SegnoPrototype?node-id=0%3A1)
-
-### Architecture (화질구지)
-수정중!
-
 ## 회의록
 |주차|월|화|수|목|금|회고|
 |-----|-----|-----|-----|-----|-----|-----|
