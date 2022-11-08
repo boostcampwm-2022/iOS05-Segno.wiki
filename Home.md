@@ -30,3 +30,5 @@ iOS 5조 "달 세뇨(Dal Segno)"의 그룹 프로젝트, Segno(세뇨)입니다.
 |Week 4|-|-|-|-|-|--|
 |Week 5|-|-|-|-|-|--|
 |Week 6|-|-|-|-|-|--|
+
+[이전 회의록](https://windy-crayfish-861.notion.site/Segno-18ceab41656d4c45a5a3fc97e9892c94)
