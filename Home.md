@@ -17,6 +17,14 @@ D.S.로 표기되는 "달 세뇨" 음악 기호와 함께 쓰이는 기호입니
 |(사진)|(사진)|(사진)|(사진)|
 |[@BaeRoNuI](https://github.com/BaeRoNuI)|[@rudah7](https://github.com/rudah7)|[@LEEYOONJONG](https://github.com/LEEYOONJONG)|[@radiantchoi](https://github.com/radiantchoi)|
 
+## 기획
+### Flow Chart
+https://miro.com/app/board/uXjVPJcZnIo=/
+### Prototype
+https://www.figma.com/file/vaVpioUuEqOvtBQ1OCDwvH/SegnoPrototype?node-id=0%3A1&t=5sVIpwezHsPEgUBi-0
+### Architecture
+https://miro.com/app/board/uXjVPG2D0QY=/
+
 ## 프로젝트 수행 기본 규칙
 - [그라운드 룰](https://windy-crayfish-861.notion.site/4764f6996db94ce2aac1fe350d3c486e)
 - [코드 컨벤션](https://windy-crayfish-861.notion.site/d9600e97c0224865a9b687c20d6e8d3d)
@@ -26,7 +34,7 @@ D.S.로 표기되는 "달 세뇨" 음악 기호와 함께 쓰이는 기호입니
 ## 회의록
 |주차|월|화|수|목|금|회고|
 |-----|-----|-----|-----|-----|-----|-----|
-|Week 1|[📋](https://windy-crayfish-861.notion.site/11-7-2a5a4be41c584a71a0adf7321c2e982c)|[📋](https://windy-crayfish-861.notion.site/11-8-44d5ad8f174f4153801a4bde1295adf5)|-|-|-|--|
+|Week 1|[📋](https://windy-crayfish-861.notion.site/11-7-2a5a4be41c584a71a0adf7321c2e982c)|[📋](https://windy-crayfish-861.notion.site/11-8-44d5ad8f174f4153801a4bde1295adf5)|[📋](https://windy-crayfish-861.notion.site/11-9-c453095615964e39ab0e81ca74f096d4)|-|-|--|
 |Week 2|-|-|-|-|-|--|
 |Week 3|-|-|-|-|-|--|
 |Week 4|-|-|-|-|-|--|
