@@ -2,6 +2,8 @@
 
 iOS 5조 "달 세뇨(Dal Segno)"의 그룹 프로젝트, Segno(세뇨)입니다.
 
+"다시 이곳의 추억에서부터, **세뇨**(**Segno**)"
+
 ## Segno(세뇨)란?
 ![Segno](https://user-images.githubusercontent.com/80261919/200613924-da969d71-ab8f-43f8-aef7-ecd1fecc8436.png)
 
