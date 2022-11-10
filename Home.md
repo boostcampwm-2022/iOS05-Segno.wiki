@@ -21,11 +21,11 @@ D.S.로 표기되는 "달 세뇨" 음악 기호와 함께 쓰이는 기호입니
 
 ## 기획
 ### Flow Chart
-https://miro.com/app/board/uXjVPJcZnIo=/
+https://miro.com/app/board/uXjVPJcZnIo=/?share_link_id=461586626097
 ### Prototype
 https://www.figma.com/file/vaVpioUuEqOvtBQ1OCDwvH/SegnoPrototype?node-id=0%3A1&t=5sVIpwezHsPEgUBi-0
 ### Architecture
-https://miro.com/app/board/uXjVPG2D0QY=/
+https://miro.com/app/board/uXjVPG2D0QY=/?share_link_id=308750867466
 
 ## 프로젝트 수행 기본 규칙
 - [그라운드 룰](https://windy-crayfish-861.notion.site/4764f6996db94ce2aac1fe350d3c486e)
