@@ -36,7 +36,7 @@ https://miro.com/app/board/uXjVPG2D0QY=/?share_link_id=308750867466
 ## 회의록
 |주차|월|화|수|목|금|회고|
 |-----|-----|-----|-----|-----|-----|-----|
-|Week 1|[📋](https://windy-crayfish-861.notion.site/11-7-2a5a4be41c584a71a0adf7321c2e982c)|[📋](https://windy-crayfish-861.notion.site/11-8-44d5ad8f174f4153801a4bde1295adf5)|[📋](https://windy-crayfish-861.notion.site/11-9-c453095615964e39ab0e81ca74f096d4)|[📋](https://windy-crayfish-861.notion.site/11-10-b989b7dddc66430a8b2f38b4064d495d)|-|--|
+|Week 1|[📋](https://windy-crayfish-861.notion.site/11-7-2a5a4be41c584a71a0adf7321c2e982c)|[📋](https://windy-crayfish-861.notion.site/11-8-44d5ad8f174f4153801a4bde1295adf5)|[📋](https://windy-crayfish-861.notion.site/11-9-c453095615964e39ab0e81ca74f096d4)|[📋](https://windy-crayfish-861.notion.site/11-10-b989b7dddc66430a8b2f38b4064d495d)|[📋](https://windy-crayfish-861.notion.site/11-11-f6d84c74e5444c019fa996eb49ff62d4)|[🎧](https://www.marimba.team/board/574c4ddb-c306-44ec-8172-459831277238)|
 |Week 2|-|-|-|-|-|--|
 |Week 3|-|-|-|-|-|--|
 |Week 4|-|-|-|-|-|--|
