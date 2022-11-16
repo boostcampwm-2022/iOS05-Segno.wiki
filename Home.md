@@ -14,7 +14,7 @@ D.S.로 표기되는 "달 세뇨" 음악 기호와 함께 쓰이는 기호입니
 그 때 그 순간 들려오는 음악을 인식해 검색하고, 사진과 함께 저장한다면, 언제든 이 **세뇨**로 돌아와 다시 삶이라는 **연주를 시작**할 수 있습니다.
 
 ## iOS 5조, "달 세뇨" (Dal Segno) 팀원 소개
-|S035 유태호|S040 이예준|S041 이윤종|S054 최경민|
+|S035 유태호, "감동"|S040 이예준, "청춘"|S041 이윤종, "감성"|S054 최경민, "낭만"|
 |---|---|---|---|
 |![](https://avatars.githubusercontent.com/u/35491206?v=4)|![](https://avatars.githubusercontent.com/u/107831192?v=4)|![](https://avatars.githubusercontent.com/u/29617557?v=4)|![](https://avatars.githubusercontent.com/u/80261919?v=4)|
 |[@BaeRoNuI](https://github.com/BaeRoNuI)|[@rudah7](https://github.com/rudah7)|[@LEEYOONJONG](https://github.com/LEEYOONJONG)|[@radiantchoi](https://github.com/radiantchoi)|
