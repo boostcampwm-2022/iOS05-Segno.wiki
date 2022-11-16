@@ -47,7 +47,7 @@ https://miro.com/app/board/uXjVPG2D0QY=/?share_link_id=308750867466
 [이전 회의록(10/10~)](https://windy-crayfish-861.notion.site/Segno-18ceab41656d4c45a5a3fc97e9892c94)
 
 ## 주간 Dal Segno
-매주 목~금에 업로드되는, 한 주간 가장 어려움을 겪었던 기술적 화두에 대해 쓰는 글
+매주 목~금에 업로드되는, 한 주간 가장 어려움을 겪었던 기술적 화두에 대해 쓰는 글 (author: S054 최경민)
 |주차|글|
 |---|---|
 |2주차|-|
