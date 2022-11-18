@@ -38,7 +38,7 @@ https://miro.com/app/board/uXjVPG2D0QY=/?share_link_id=308750867466
 |주차|월|화|수|목|금|회고|
 |-----|-----|-----|-----|-----|-----|-----|
 |Week 1|[📋](https://windy-crayfish-861.notion.site/11-7-2a5a4be41c584a71a0adf7321c2e982c)|[📋](https://windy-crayfish-861.notion.site/11-8-44d5ad8f174f4153801a4bde1295adf5)|[📋](https://windy-crayfish-861.notion.site/11-9-c453095615964e39ab0e81ca74f096d4)|[📋](https://windy-crayfish-861.notion.site/11-10-b989b7dddc66430a8b2f38b4064d495d)|[📋](https://windy-crayfish-861.notion.site/11-11-f6d84c74e5444c019fa996eb49ff62d4)|[🎧](https://www.marimba.team/board/574c4ddb-c306-44ec-8172-459831277238)|
-|Week 2|[📋](https://windy-crayfish-861.notion.site/11-14-815b0394f671402bbe6862a2af4a2cb8)|[📋](https://windy-crayfish-861.notion.site/11-15-bdb3e262fd694ca5ac85fdab9b35046a)|[📋](https://windy-crayfish-861.notion.site/11-16-5fc8c27870f24e92a1d9b3d7fdcd5718)|[📋](https://windy-crayfish-861.notion.site/11-17-83c8a344028340feaa8b200b12c096df)|-|--|
+|Week 2|[📋](https://windy-crayfish-861.notion.site/11-14-815b0394f671402bbe6862a2af4a2cb8)|[📋](https://windy-crayfish-861.notion.site/11-15-bdb3e262fd694ca5ac85fdab9b35046a)|[📋](https://windy-crayfish-861.notion.site/11-16-5fc8c27870f24e92a1d9b3d7fdcd5718)|[📋](https://windy-crayfish-861.notion.site/11-17-83c8a344028340feaa8b200b12c096df)|-|[🎧](https://www.marimba.team/board/35475950-1c87-4631-9af2-e020becd69b7)|
 |Week 3|-|-|-|-|-|--|
 |Week 4|-|-|-|-|-|--|
 |Week 5|-|-|-|-|-|--|
