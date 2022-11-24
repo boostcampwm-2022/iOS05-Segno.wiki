@@ -51,7 +51,7 @@ https://miro.com/app/board/uXjVPG2D0QY=/?share_link_id=308750867466
 |주차|글|
 |---|---|
 |2주차|[📝](https://windy-crayfish-861.notion.site/11-17-Apple-OAuth-Clean-Architecture-9ea050c70f7b4511b55f6066088064c2)|
-|3주차|-|
+|3주차|[📝](https://windy-crayfish-861.notion.site/11-24-RxSwift-materialize-78afec14d601428e8e71caa9a16ed109)|
 |4주차|-|
 |5주차|-|
 |6주차|-|
