@@ -41,7 +41,7 @@ https://miro.com/app/board/uXjVPG2D0QY=/?share_link_id=308750867466
 |Week 2|[📋](https://windy-crayfish-861.notion.site/11-14-815b0394f671402bbe6862a2af4a2cb8)|[📋](https://windy-crayfish-861.notion.site/11-15-bdb3e262fd694ca5ac85fdab9b35046a)|[📋](https://windy-crayfish-861.notion.site/11-16-5fc8c27870f24e92a1d9b3d7fdcd5718)|[📋](https://windy-crayfish-861.notion.site/11-17-83c8a344028340feaa8b200b12c096df)|-|[🎧](https://www.marimba.team/board/35475950-1c87-4631-9af2-e020becd69b7)|
 |Week 3|[📋](https://windy-crayfish-861.notion.site/11-21-bafbea33d3ff4ae9be3f6a286b0c21f8)|[📋](https://windy-crayfish-861.notion.site/11-22-d9c73420551146d790cdf2c6e58c488e)|[📋](https://windy-crayfish-861.notion.site/11-23-d7021806970f42a7a18dadea7b64c79a)|[📋](https://windy-crayfish-861.notion.site/11-24-3c9e361354934555b0c5d10d8353173b)|[📋](https://windy-crayfish-861.notion.site/11-25-1d9736e686ef4018a9654a4e810e907a)|[🎧](https://www.marimba.team/board/87ad5871-a3fc-4af8-9450-e3a84fdcb79d)|
 |Week 4|[📋](https://windy-crayfish-861.notion.site/11-28-174bd093402640f0ba659dcd493fe8c7)|[📋](https://windy-crayfish-861.notion.site/11-29-8f2478cb8a4a4f51839ac81f3f7d8250)|[📋](https://windy-crayfish-861.notion.site/11-30-acbe57e08490469fa615c0ad181aef53)|[📋](https://windy-crayfish-861.notion.site/12-1-3a1b172aeb014cc989f6b6c039d61cd2)|[📋](https://windy-crayfish-861.notion.site/12-2-dd117d61a4d34de0a61d9c6b5f0bcff0)|[🎧](https://www.marimba.team/board/d5665426-6265-466f-901c-08cfec989f7f)|
-|Week 5|[📋](https://windy-crayfish-861.notion.site/12-5-29f0cd1720244d0f9ad84ed6f99622ce)|-|-|-|-|--|
+|Week 5|[📋](https://windy-crayfish-861.notion.site/12-5-29f0cd1720244d0f9ad84ed6f99622ce)|[📋](https://windy-crayfish-861.notion.site/12-7-b8f66b1d961148fd92b27a156a238b68)|-|-|-|--|
 |Week 6|-|-|-|-|-|--|
 
 [이전 회의록(10/10~)](https://windy-crayfish-861.notion.site/Segno-18ceab41656d4c45a5a3fc97e9892c94)
@@ -52,6 +52,6 @@ https://miro.com/app/board/uXjVPG2D0QY=/?share_link_id=308750867466
 |---|---|
 |2주차|[📝](https://windy-crayfish-861.notion.site/11-17-Apple-OAuth-Clean-Architecture-9ea050c70f7b4511b55f6066088064c2)|
 |3주차|[📝](https://windy-crayfish-861.notion.site/11-24-RxSwift-materialize-78afec14d601428e8e71caa9a16ed109)|
-|4주차|-|
+|4주차|[📝](https://windy-crayfish-861.notion.site/12-4-ShazamKit-MusicKit-96d91af95da84dd2a70ff5f338ab4521)|
 |5주차|-|
 |6주차|-|
