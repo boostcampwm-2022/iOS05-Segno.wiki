@@ -42,5 +42,86 @@
 
 
 
-## 데일리 스크럼
+## 📄 회의록
 
+ <details>
+    <summary>
+      0주차
+    </summary>
+    <ul>
+      <li><a href="https://windy-crayfish-861.notion.site/10-10-588f538aa1f24b3f9b7a1fd5aab4e470">10/10</a></li>
+      <li><a href="https://windy-crayfish-861.notion.site/10-14-fb17b197a6944f90a8377409ea957db9">10/14</a></li>
+      <li><a href="https://windy-crayfish-861.notion.site/10-19-6c2d23aad9d54ca0982ff7ac1b9b4dd9">10/19</a></li>
+      <li><a href="https://windy-crayfish-861.notion.site/10-23-198a1f5b63ff47669e6ecbf11e7f52f6">10/23</a></li>
+      <li><a href="https://windy-crayfish-861.notion.site/10-26-323f3db341e34303906a3ecf85558c52">10/26</a></li>
+      <li><a href="https://windy-crayfish-861.notion.site/10-28-45a77f9affa444ec8da25f38f8564bb5">10/28</a></li>
+      <li><a href="https://windy-crayfish-861.notion.site/11-4-b9394206545d4ce1a47377809bb62829">11/4</a></li>
+      <li><a href="https://windy-crayfish-861.notion.site/11-5-f56d5512fbf84c27b7988297dc3d5bc7">11/5</a></li>
+    </ul>
+  </details>
+<details>
+    <summary>
+      1주차
+    </summary>
+    <ul>
+      <li><a href="https://windy-crayfish-861.notion.site/11-8-44d5ad8f174f4153801a4bde1295adf5">11/8 스크럼</a></li>
+      <li><a href="https://windy-crayfish-861.notion.site/11-9-c453095615964e39ab0e81ca74f096d4">11/9 스크럼</a></li>
+      <li><a href="https://windy-crayfish-861.notion.site/11-10-b989b7dddc66430a8b2f38b4064d495d">11/10 스크럼</a></li>
+      <li><a href="https://windy-crayfish-861.notion.site/11-11-f6d84c74e5444c019fa996eb49ff62d4">11/11 스크럼</a></li>
+      <li><a href="https://windy-crayfish-861.notion.site/11-13-2b8ea570a8bf4c95b3257dfd0d8b3436">11/13 디자인 회의</a></li>
+    </ul>
+</details>
+<details>
+    <summary>
+      2주차
+    </summary>
+    <ul>
+      <li><a href="https://windy-crayfish-861.notion.site/11-15-bdb3e262fd694ca5ac85fdab9b35046a">11/15 스크럼</a></li>
+      <li><a href="https://windy-crayfish-861.notion.site/11-16-5fc8c27870f24e92a1d9b3d7fdcd5718">11/16 스크럼</a></li>
+      <li><a href="https://windy-crayfish-861.notion.site/11-17-83c8a344028340feaa8b200b12c096df">11/17 스크럼</a></li>
+    </ul>
+</details>
+<details>
+    <summary>
+      3주차
+    </summary>
+    <ul>
+      <li><a href="https://windy-crayfish-861.notion.site/11-22-d9c73420551146d790cdf2c6e58c488e">11/22 스크럼</a></li>
+      <li><a href="https://windy-crayfish-861.notion.site/11-23-d7021806970f42a7a18dadea7b64c79a">11/23 스크럼</a></li>
+      <li><a href="https://windy-crayfish-861.notion.site/11-24-3c9e361354934555b0c5d10d8353173b">11/24 스크럼</a></li>
+    </ul>
+</details>
+<details>
+    <summary>
+      4주차
+    </summary>
+    <ul>
+      <li><a href="https://windy-crayfish-861.notion.site/11-29-8f2478cb8a4a4f51839ac81f3f7d8250">11/29 스크럼</a></li>
+      <li><a href="https://windy-crayfish-861.notion.site/11-30-acbe57e08490469fa615c0ad181aef53">11/30 스크럼</a></li>
+      <li><a href="https://windy-crayfish-861.notion.site/12-1-3a1b172aeb014cc989f6b6c039d61cd2">12/1 스크럼</a></li>
+      <li><a href="https://windy-crayfish-861.notion.site/12-2-dd117d61a4d34de0a61d9c6b5f0bcff0">12/2 스크럼</a></li>
+    </ul>
+</details>
+<details>
+    <summary>
+      5주차
+    </summary>
+    <ul>
+      <li><a href="https://windy-crayfish-861.notion.site/12-6-a1ebef51e0534bb796d6698cb1842911">12/6 스크럼</a></li>
+      <li><a href="https://windy-crayfish-861.notion.site/12-7-b8f66b1d961148fd92b27a156a238b68">12/7 스크럼</a></li>
+      <li><a href="https://windy-crayfish-861.notion.site/12-8-820dbab8068c478caf7fd5e9171c7a3b">12/8 스크럼</a></li>
+      <li><a href="https://windy-crayfish-861.notion.site/12-9-907317afa29e4090b27ac1f753b8bc1e">12/9 스크럼</a></li>
+    </ul>
+</details>
+<details>
+    <summary>
+      6주차
+    </summary>
+    <ul>
+      <li><a href="https://windy-crayfish-861.notion.site/12-13-717c780dae7742649b6bb9ac1f7a64ac">12/13 스크럼</a></li>
+      <li><a href="">12/14 스크럼</a></li>
+      <li><a href="">12/15 스크럼</a></li>
+    </ul>
+</details>
+
+피드백 https://windy-crayfish-861.notion.site/11-25-1d9736e686ef4018a9654a4e810e907a
