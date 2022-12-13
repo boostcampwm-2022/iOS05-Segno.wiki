@@ -131,3 +131,10 @@
 - [4주차]()
 - [5주차]()
 - [6주차]()
+
+## 🎶 Weekly Dal Segno
+
+- [11/17 Apple OAuth + Clean Architecture](https://windy-crayfish-861.notion.site/11-17-Apple-OAuth-Clean-Architecture-9ea050c70f7b4511b55f6066088064c2)
+- [11/24 RxSwift - materialize](https://windy-crayfish-861.notion.site/11-24-RxSwift-materialize-78afec14d601428e8e71caa9a16ed109)
+- [12/4 ShazamKit + MusicKit](https://windy-crayfish-861.notion.site/12-4-ShazamKit-MusicKit-96d91af95da84dd2a70ff5f338ab4521)
+- [12/11 delegate 함수 반환값을 어떻게 스트림으로 만들 것인가]()
