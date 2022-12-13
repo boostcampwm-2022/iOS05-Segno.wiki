@@ -16,7 +16,7 @@
 
 ## 🖋️ 기술 스택 
 
-- [MVVM-C](https://github.com/boostcampwm-2022/iOS05-Segno#mvvm-
+- [MVVM-C](https://github.com/boostcampwm-2022/iOS05-Segno#mvvm-c)
 - [Clean Architecture](https://github.com/boostcampwm-2022/iOS05-Segno#clean-architecture)
 - [RxSwift](https://github.com/boostcampwm-2022/iOS05-Segno#rxswift)
 - [ShazamKit & MusicKit](https://github.com/boostcampwm-2022/iOS05-Segno#shazamkit--musickit)
