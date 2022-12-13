@@ -122,11 +122,11 @@
 
 ## 👨🏻‍🏫 멘토링
 
-- [2주차]()
+- [2주차](https://windy-crayfish-861.notion.site/42b818863bc0428b802d4ff73a833c93)
 - [3주차](https://windy-crayfish-861.notion.site/11-25-1d9736e686ef4018a9654a4e810e907a)
-- [4주차]()
-- [5주차]()
-- [6주차]()
+- [4주차](https://windy-crayfish-861.notion.site/aa0c65a1eb344139bae49906b8d659a2)
+- [5주차](https://windy-crayfish-861.notion.site/12-8-e5e8a4804efb4e368c7844749da87f12)
+- [6주차](https://windy-crayfish-861.notion.site/12-13-9e34dfca89f94d4eab2e21024a05857d)
 
 ## 🎶 Weekly Dal Segno
 
