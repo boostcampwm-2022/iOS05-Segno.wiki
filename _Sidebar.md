@@ -39,9 +39,6 @@
 - [5주차](https://windy-crayfish-861.notion.site/12-5-29f0cd1720244d0f9ad84ed6f99622ce)
 - [6주차](https://windy-crayfish-861.notion.site/12-12-19bd8f888ede44b89fcb09699d0b114c)
 
-
-
-
 ## 📄 회의록
 
  <details>
