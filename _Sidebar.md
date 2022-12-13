@@ -16,12 +16,11 @@
 
 ## 🖋️ 기술 스택 
 
-- [기술 스택](https://github.com/boostcampwm-2022/iOS05-Segno#%EF%B8%8F-기술-스택)
-    - [MVVM-C](https://github.com/boostcampwm-2022/iOS05-Segno#mvvm-c)
-    - [Clean Architecture](https://github.com/boostcampwm-2022/iOS05-Segno#clean-architecture)
-    - [RxSwift](https://github.com/boostcampwm-2022/iOS05-Segno#rxswift)
-    - [ShazamKit & MusicKit](https://github.com/boostcampwm-2022/iOS05-Segno#shazamkit--musickit)
-    - [MapKit](https://github.com/boostcampwm-2022/iOS05-Segno#mapkit)
+- [MVVM-C](https://github.com/boostcampwm-2022/iOS05-Segno#mvvm-
+- [Clean Architecture](https://github.com/boostcampwm-2022/iOS05-Segno#clean-architecture)
+- [RxSwift](https://github.com/boostcampwm-2022/iOS05-Segno#rxswift)
+- [ShazamKit & MusicKit](https://github.com/boostcampwm-2022/iOS05-Segno#shazamkit--musickit)
+- [MapKit](https://github.com/boostcampwm-2022/iOS05-Segno#mapkit)
 
 ## 📺 주차별 데모
 
