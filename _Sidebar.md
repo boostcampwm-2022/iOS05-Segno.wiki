@@ -138,3 +138,4 @@
 ## 👨🏻‍🎓 기술 공유
 
 - [S041 이윤종 - Keychain](https://yoonjong.notion.site/Keychain-a5f057b5d62f471c8f111e81206f8a88)
+- [S054 최경민 - ShazamKit + MusicKit](https://windy-crayfish-861.notion.site/12-4-ShazamKit-MusicKit-96d91af95da84dd2a70ff5f338ab4521)
