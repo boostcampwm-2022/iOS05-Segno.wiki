@@ -134,6 +134,7 @@
 - [RxSwift - materialize](https://windy-crayfish-861.notion.site/11-24-RxSwift-materialize-78afec14d601428e8e71caa9a16ed109)
 - [ShazamKit + MusicKit](https://windy-crayfish-861.notion.site/12-4-ShazamKit-MusicKit-96d91af95da84dd2a70ff5f338ab4521)
 - [delegate 함수 반환값을 어떻게 스트림으로 만들 것인가]()
+- [클린 아키텍처 구조에서 유즈케이스 테스트하기](https://yoonjong.tistory.com/entry/클린-아키텍처-구조에서-유즈케이스-테스트하기)
 
 ## 👨🏻‍🎓 기술 공유
 
