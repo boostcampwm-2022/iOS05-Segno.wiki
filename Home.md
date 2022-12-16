@@ -53,5 +53,5 @@ https://miro.com/app/board/uXjVPG2D0QY=/?share_link_id=308750867466
 |2주차|[📝](https://windy-crayfish-861.notion.site/11-17-Apple-OAuth-Clean-Architecture-9ea050c70f7b4511b55f6066088064c2)|Apple OAuth + Clean Architecture|최경민|
 |3주차|[📝](https://windy-crayfish-861.notion.site/11-24-RxSwift-materialize-78afec14d601428e8e71caa9a16ed109)|RxSwift - materialize|최경민|
 |4주차|[📝](https://windy-crayfish-861.notion.site/12-4-ShazamKit-MusicKit-96d91af95da84dd2a70ff5f338ab4521)|ShazamKit + MusicKit|최경민|
-|5주차|-|-|-|
+|5주차|[📝](https://windy-crayfish-861.notion.site/12-10-Delegate-d7501be5476744f690e27c4e5efd2552)|Delegate 함수 반환값을 어떻게 스트림으로 만들 것인가|최경민|
 |6주차|[📝](https://yoonjong.tistory.com/entry/클린-아키텍처-구조에서-유즈케이스-테스트하기)|클린 아키텍처 구조에서 유즈케이스 테스트하기|이윤종|
